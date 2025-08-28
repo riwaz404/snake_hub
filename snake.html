@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Hubs</title>
+    <link rel="stylesheet" href="snake.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>Snake Hubs</h1>
+        </header>
+        
+        <div id="score-container">
+            <div id="score">Score: 0</div>
+            <div id="high-score">High Score: 0</div>
+        </div>
+        
+        <div id="game-board">
+            <div id="game-over">
+                <h2>Game Over!</h2>
+                <div id="final-score">Your score: 0 | High score: 0</div>
+                <button id="restart-button">Play Again</button>
+                <button id="menu-button">Main Menu</button>
+            </div>
+        </div>
+        
+        <div id="main-menu">
+            <div class="menu-section">
+                <h3>Game Type</h3>
+                <div class="options">
+                    <div class="option selected" id="classic">Classic</div>
+                    <div class="option" id="endless">Endless</div>
+                </div>
+            </div>
+            
+            <div class="menu-section">
+                <h3>Speed</h3>
+                <div class="options">
+                    <div class="option" id="slow">Slow</div>
+                    <div class="option selected" id="medium">Medium</div>
+                    <div class="option" id="fast">Fast</div>
+                </div>
+            </div>
+            
+            <div class="menu-section">
+                <h3>Wall Collision</h3>
+                <div class="options">
+                    <div class="option selected" id="wall-on">On</div>
+                    <div class="option" id="wall-off">Off</div>
+                </div>
+            </div>
+            
+            <div class="menu-section">
+                <h3>Sound</h3>
+                <div class="options">
+                    <div class="option selected" id="sound-on">On</div>
+                    <div class="option" id="sound-off">Off</div>
+                </div>
+            </div>
+            
+            <div class="menu-section" id="store">
+                <h3>Snake Skins Store</h3>
+                <div id="snake-options">
+                    <div class="snake-option" data-skin="banded" data-price="0">
+                        <div class="snake-preview">
+                            <div class="segment" style="background: repeating-linear-gradient(45deg, #00aaff, #00aaff 5px, #0088cc 5px, #0088cc 10px);"></div>
+                            <div class="segment" style="background: repeating-linear-gradient(45deg, #00aaff, #00aaff 5px, #0088cc 5px, #0088cc 10px);"></div>
+                            <div class="segment" style="background: repeating-linear-gradient(45deg, #00aaff, #00aaff 5px, #0088cc 5px, #0088cc 10px);"></div>
+                            Banded Krait (Default)
+                        </div>
+                        <div class="price">Owned</div>
+                    </div>
+                    <div class="snake-option locked" data-skin="green" data-price="100">
+                        <div class="snake-preview">
+                            <div class="segment" style="background-color: #4CAF50;"></div>
+                            <div class="segment" style="background-color: #4CAF50;"></div>
+                            <div class="segment" style="background-color: #4CAF50;"></div>
+                            Green Viper
+                        </div>
+                        <div class="price">100 Frogs</div>
+                    </div>
+                    <div class="snake-option locked" data-skin="red" data-price="500">
+                        <div class="snake-preview">
+                            <div class="segment" style="background-color: #F44336;"></div>
+                            <div class="segment" style="background-color: #F44336;"></div>
+                            <div class="segment" style="background-color: #F44336;"></div>
+                            Red Cobra
+                        </div>
+                        <div class="price">500 Frogs</div>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="start-game">Start Game</button>
+        </div>
+    </div>
+
+    <script src="snake.js"></script>
+</body>
+</html>
